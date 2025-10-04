@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Pessoal - Maria Eduarda de Melo Barbosa</title>
+    
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 40px;
+            background-color: #f4f4f4;
+            color: #333;
+            text-align: center;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+        h1 {
+            color: #0f5a5f; /* Título com cor */
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #3aafa5; /* Título com cor */
+            margin-bottom: 20px;
+        }
+        /* ESTILO E RESPONSIVIDADE DA IMAGEM */
+        .profile-img {
+            /* Dimensões Fixas */
+            width: 50px; 
+            height: 50px; 
+            
+            /* Formato e Adaptação */
+            border-radius: 50%; /* Deixa a imagem redonda */
+            object-fit: cover; /* Garante que a imagem preencha o círculo sem distorcer */
+            
+            /* Estilo e Posição */
+            border: 5px solid #0b5252;
+            display: block; /* Garante que ela possa ser centralizada */
+            margin: 0 auto 25px auto; /* Centraliza a imagem e adiciona margem inferior */
+            
+            /* Regras de Compactação/Responsividade */
+            max-width: 100%; /* Garante que a imagem se adapte em telas menores */
+            height: auto;    /* Mantém a proporção (impede que estique) */
+        }
+        p {
+            text-align: justify;
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        .social-link {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #28a745; /* Cor de fundo do link */
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .social-link:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <h1>Maria Eduarda de Melo Barbosa</h1>
+        <h2>Bem-vindo ao meu site pessoal</h2>
+        <h3>sobre mim</h3>
+        
+        <p>
+            Olá! Meu nome é Maria Eduarda de Melo Barbosa, tenho 23 anos e sou um estudante de Análise e Desenvolvimento de Sistemas da Turma 2 apaixonada pela área da Saúde.
+            Atualmente, estou focada em aprender Linguagem HTML e CSS para construir projetos inovadores e me aperfeiçoar. Acredito que a combinação de criatividade e lógica é a chave para o sucesso. Nos meus momentos livres, eu gosto de ir para a academia e passear ao ar livre com minha família
+        </p>
+
+        <img 
+            src="MinhaFoto.jpeg.jpg" 
+            alt="Foto de perfil de Maria Eduarda" 
+            class="MinhaFoto.jpeg"
+        >
+        
+        <p>
+            Conecte-se e veja mais sobre meus projetos e jornada:
+        </p>
+        
+        <a 
+            href="https://www.instagram.com/izziimalia" 
+            target="_blank" 
+            class="social-link"
+        >
+            Acesse Minha Rede Social
+        </a>
+
+    </div>
+</body>
+</html>
